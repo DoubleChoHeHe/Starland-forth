@@ -18,8 +18,6 @@ body {
     background: url('../Image/background_main.jpg') center center / cover no-repeat fixed;
     min-height: 100vh;
     flex-direction: column;
-    padding-top: 100px;
-    overflow-y: hidden;
 }
 
 .bro {
