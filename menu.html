@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starland Menu</title>
+    <link rel="stylesheet" href="./CSS/menu.css">
+
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">☕ Starland</div>
+
+        <nav>
+            <a href="./index.html">Trang chủ</a>
+            <a href="./menu.html">Menu</a>
+            <a href="abt.html">Về chúng tôi</a>
+            <a href="./report.html">Phản hồi</a>
+            <a href="./register.html">Đăng kí</a>
+        </nav>
+    </header>
+
+
+    <h1>☕ Menu Cà Phê Starland</h1>
+
+    <div class="product-grid">
+
+        <!-- 1 -->
+        <div class="card">
+            <img src="./Image/Expresso.jpg">
+
+            <div class="card-content">
+                <h2>Espresso</h2>
+
+                <p>
+                    Đậm vị, thơm nồng và cực kỳ mạnh mẽ cho ngày mới.
+                </p>
+
+                <div class="price">45.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=espresso" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Espresso', 45000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <img src="./Image/Cappuchino.jpg">
+
+            <div class="card-content">
+                <h2>Cappuccino</h2>
+
+                <p>
+                    Lớp bọt sữa mềm mịn hòa quyện cùng espresso.
+                </p>
+
+                <div class="price">55.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=cappuccino" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Cappuccino', 55000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+            <img src="./Image/latte.avif">
+
+            <div class="card-content">
+                <h2>Latte</h2>
+
+                <p>
+                    Hương vị nhẹ nhàng, phù hợp cho mọi khách hàng.
+                </p>
+
+                <div class="price">50.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=latte" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Latte', 50000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <img src="./Image/mocha.jpg">
+
+            <div class="card-content">
+                <h2>Mocha</h2>
+
+                <p>
+                    Kết hợp giữa chocolate và cà phê đầy hấp dẫn.
+                </p>
+
+                <div class="price">60.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=mocha" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Mocha', 60000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+            <img src="./Image/Americano.jpg">
+
+            <div class="card-content">
+                <h2>Americano</h2>
+
+                <p>
+                    Vị cà phê nguyên bản pha loãng nhẹ nhàng.
+                </p>
+
+                <div class="price">40.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=americano" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Americano', 40000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+            <img src="./Image/ColdBrew.jpg">
+
+            <div class="card-content">
+                <h2>Cold Brew</h2>
+
+                <p>
+                    Cà phê ủ lạnh mát lạnh cho ngày hè năng động.
+                </p>
+
+                <div class="price">65.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=coldbrew" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Cold Brew', 65000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+            <img src="./Image/CaramelLatte.jpg">
+
+            <div class="card-content">
+                <h2>Caramel Latte</h2>
+
+                <p>
+                    Hương caramel ngọt dịu hòa cùng sữa béo ngậy.
+                </p>
+
+                <div class="price">70.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=caramellatte" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Caramel Latte', 70000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <img src="./Image/Macchiato.jpg">
+
+            <div class="card-content">
+                <h2>Macchiato</h2>
+
+                <p>
+                    Vị espresso mạnh mẽ cùng lớp foam mịn.
+                </p>
+
+                <div class="price">58.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=macchiato" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Macchiato', 58000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="card">
+            <img src="./Image/Irish.jpg">
+
+            <div class="card-content">
+                <h2>Irish Coffee</h2>
+
+                <p>
+                    Hương vị độc đáo với lớp kem béo hấp dẫn.
+                </p>
+
+                <div class="price">75.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=irish" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Irish', 75000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="card">
+            <img src="./Image/affogato.jpg">
+
+            <div class="card-content">
+                <h2>Affogato</h2>
+
+                <p>
+                    Kem vani kết hợp espresso nóng cực kỳ hấp dẫn.
+                </p>
+
+                <div class="price">68.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=affogato" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Affogato', 68000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="card">
+            <img src="./Image/FlatWhite.jpg">
+
+            <div class="card-content">
+                <h2>Flat White</h2>
+
+                <p>
+                    Cân bằng hoàn hảo giữa sữa và espresso.
+                </p>
+
+                <div class="price">52.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=flatwhite" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Flat White', 52000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="card">
+            <img src="./Image/hazelnut-coffee.jpg">
+
+            <div class="card-content">
+                <h2>Hazelnut Coffee</h2>
+
+                <p>
+                    Hương hạt dẻ thơm béo cực kỳ cuốn hút.
+                </p>
+
+                <div class="price">72.000đ</div>
+
+                <div class="button-group">
+                    <a href="product-vip.html?coffee=hazelnut" class="buy-btn">
+                        Chi tiết
+                    </a>
+
+                    <button class="buy-btn" onclick="buyProduct('Cà phê Hazelnut', 72000)">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <footer>
+        © 2026 Starland | All Rights Reserved | Contact: giabaotruong1102@gmail.com or (+84)987408523
+    </footer>
+    <script>
+        function buyProduct(name, price) {
+            window.location.href =
+                `pay.html?name=${encodeURIComponent(name)}&price=${price}`;
+        }
+    </script>
+
+</body>
+
+</html>

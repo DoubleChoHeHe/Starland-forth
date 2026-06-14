@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán</title>
+    <link rel="stylesheet" href="./CSS/pay.css">
+</head>
+
+<body>
+        <header>
+        <div class="logo">☕ Starland</div>
+
+        <nav>
+            <a href="./index.html">Trang chủ</a>
+            <a href="./menu.html">Menu</a>
+            <a href="./abt.html">Về chúng tôi</a>
+            <a href="./report.html">Phản hồi</a>
+            <a href="./register.html">Đăng kí</a>
+        </nav>
+    </header>
+    <div class="overlay">
+        <div class="payment-container">
+
+            <h1>☕ Thanh Toán Đơn Hàng</h1>
+
+            <div class="product-info">
+                <h2 id="productName">Sản phẩm</h2>
+                <p>Giá: <span id="productPrice"></span> VNĐ</p>
+            </div>
+
+            <form>
+
+                <div class="input-group">
+                    <label>Họ và tên</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Số điện thoại</label>
+                    <input type="tel" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Địa chỉ giao hàng</label>
+                    <textarea required></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label>Phương thức thanh toán</label>
+                    <select>
+                        <option>Tiền mặt khi nhận hàng</option>
+                        <option>Chuyển khoản ngân hàng</option>
+                        <option>Ví điện tử</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="pay-btn">
+                    Xác Nhận Thanh Toán
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+    <footer>
+        © 2026 Starland | All Rights Reserved | Contact: giabaotruong1102@gmail.com or (+84)987408523
+    </footer>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        const productName = params.get("name");
+        const productPrice = params.get("price");
+
+        document.getElementById("productName").textContent =
+            productName || "Chưa chọn sản phẩm";
+
+        document.getElementById("productPrice").textContent =
+            Number(productPrice).toLocaleString('vi-VN') + "đ";
+    </script>
+
+</body>
+
+</html>

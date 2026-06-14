@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:url('../Image/bg.jpg') center/cover no-repeat;
+}
+header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #6f4e37;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2d1e17;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c08b5c;
+}
+.overlay{
+    min-height:100vh;
+    background:rgba(40,20,10,0.65);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:120px 20px 40px;
+}
+
+.payment-container{
+    width:100%;
+    max-width:600px;
+    background:rgba(255,248,240,0.5);
+    backdrop-filter: blur(10px) ;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.payment-container h1{
+    text-align:center;
+    color:#5c3a21;
+    margin-bottom:25px;
+}
+
+.product-info{
+    background:#f3e4d7;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.product-info h2{
+    color:#5c3a21;
+    margin-bottom:8px;
+}
+
+.product-info p{
+    font-size:18px;
+    font-weight:bold;
+    color:#7b4b28;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:6px;
+    color:#5c3a21;
+    font-weight:bold;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select{
+    width:100%;
+    padding:12px;
+    border:2px solid #d2b48c;
+    border-radius:10px;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus{
+    border-color:#8b5a2b;
+}
+
+textarea{
+    resize:none;
+    height:100px;
+}
+
+.pay-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#6f4e37;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.pay-btn:hover{
+    background:#4e3422;
+}
+footer {
+    width: 100%;
+    padding: 20px;
+    margin-top: 40px;
+
+    text-align: center;
+    color: white;
+
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(10px);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    position: relative;
+    bottom: 0;
+}

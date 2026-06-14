@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="./CSS/login.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Đăng nhập</h2>
+
+        <form action="index-vip.html">
+            <label for="username">Tên đăng nhập</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Mật khẩu</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="button" onclick="login()">Đăng nhập</button>
+        </form>
+
+        <div class="switch">
+            <p>Chưa có tài khoản? <a href="register.html">Đăng ký</a></p>
+        </div>
+    </div>
+    <script>
+        function login() {
+            const username = document.getElementById("username").value;
+
+            localStorage.setItem("username", username);
+
+            window.location.href = "index-vip.html";
+        }
+    </script>
+
+</body>
+
+</html>

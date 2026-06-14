@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm</title>
+
+    <link rel="stylesheet" href="./CSS/product.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">☕ Starland</div>
+
+        <nav>
+            <a href="./index-vip.html">Trang chủ</a>
+            <a href="./menu-vip.html">Menu</a>
+            <a href="./abt2.html">Về chúng tôi</a>
+            <a href="./report.html">Phản hồi</a>
+            <a href="./index.html">Đăng xuất</a>
+        </nav>
+    </header>
+
+
+    <div class="container">
+
+        <div class="image-section">
+            <img id="coffeeImage">
+        </div>
+
+        <div class="info-section">
+
+            <h1 id="coffeeName"></h1>
+
+            <div class="price" id="coffeePrice"></div>
+
+            <p id="coffeeDescription"></p>
+
+            <div class="feature-box">
+                <h3>☕ Đặc điểm</h3>
+
+                <ul>
+                    <li>Hạt cà phê tuyển chọn</li>
+                    <li>Pha chế thủ công</li>
+                    <li>Không chất bảo quản</li>
+                    <li>Phục vụ trong ngày</li>
+                </ul>
+            </div>
+
+            <div class="button-group">
+
+                <button class="btn buy-btn" id="buyBtn">
+                    Mua ngay
+                </button>
+
+                <a href="./menu.html" class="btn back-btn">
+                    Quay lại menu
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Starland | All Rights Reserved | Contact:
+        giabaotruong1102@gmail.com or (+84)987408523
+    </footer>
+
+    <script>
+
+        const coffees = {
+
+            espresso: {
+                name: "Espresso",
+                price: 25000,
+                image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+                description: "Espresso là nền tảng của hầu hết các thức uống cà phê hiện đại. Hương vị đậm đà, mạnh mẽ và giàu năng lượng."
+            },
+
+            cappuccino: {
+                name: "Cappuccino",
+                price: 35000,
+                image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
+                description: "Sự hòa quyện giữa espresso, sữa nóng và lớp bọt sữa mềm mịn."
+            },
+
+            latte: {
+                name: "Latte",
+                price: 30000,
+                image: "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+                description: "Một lựa chọn nhẹ nhàng với nhiều sữa hơn, phù hợp cho mọi đối tượng."
+            },
+
+            mocha: {
+                name: "Mocha",
+                price: 40000,
+                image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735",
+                description: "Sự kết hợp hoàn hảo giữa chocolate và cà phê."
+            },
+
+            americano: {
+                name: "Americano",
+                price: 20000,
+                image: "https://images.unsplash.com/photo-1517701604599-bb29b565090c",
+                description: "Espresso pha loãng với nước nóng, giữ nguyên hương vị cà phê nguyên bản."
+            },
+
+            coldbrew: {
+                name: "Cold Brew",
+                price: 45000,
+                image: "https://images.unsplash.com/photo-1521302080334-4bebac2763a6",
+                description: "Ủ lạnh trong nhiều giờ tạo nên vị ngọt tự nhiên và ít đắng."
+            },
+
+            caramellatte: {
+                name: "Caramel Latte",
+                price: 50000,
+                image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd",
+                description: "Caramel thơm ngọt hòa cùng espresso và sữa béo."
+            },
+
+            macchiato: {
+                name: "Macchiato",
+                price: 38000,
+                image: "https://images.unsplash.com/photo-1512568400610-62da28bc8a13",
+                description: "Espresso mạnh mẽ với lớp foam sữa mịn phía trên."
+            },
+
+            irish: {
+                name: "Irish Coffee",
+                price: 55000,
+                image: "https://images.unsplash.com/photo-1507133750040-4a8f57021571",
+                description: "Hương vị đặc trưng với lớp kem béo hấp dẫn."
+            },
+
+            affogato: {
+                name: "Affogato",
+                price: 48000,
+                image: "https://images.unsplash.com/photo-1459755486867-b55449bb39ff",
+                description: "Kem vani lạnh kết hợp espresso nóng tạo trải nghiệm độc đáo."
+            },
+
+            flatwhite: {
+                name: "Flat White",
+                price: 32000,
+                image: "https://images.unsplash.com/photo-1445116572660-236099ec97a0",
+                description: "Sự cân bằng hoàn hảo giữa sữa và espresso."
+            },
+
+            hazelnut: {
+                name: "Hazelnut Coffee",
+                price: 52000,
+                image: "https://images.unsplash.com/photo-1498804103079-a6351b050096",
+                description: "Hương hạt dẻ thơm béo mang lại cảm giác sang trọng."
+            }
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const coffee = params.get("coffee");
+
+        const item = coffees[coffee];
+
+        if (item) {
+
+            document.getElementById("coffeeName").textContent = item.name;
+
+            document.getElementById("coffeePrice").textContent =
+                item.price.toLocaleString('vi-VN') + "đ";
+
+            document.getElementById("coffeeDescription").textContent =
+                item.description;
+
+            document.getElementById("coffeeImage").src =
+                item.image;
+
+            document.getElementById("buyBtn").onclick = () => {
+
+                window.location.href =
+                    `pay.html?name=${encodeURIComponent(item.name)}&price=${item.price}`;
+
+            };
+        }
+
+    </script>
+
+</body>
+
+</html>
